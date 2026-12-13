@@ -39,3 +39,11 @@ All runs use **GPU** via `--device gpu` and the script sets:
 2. Run:
    ```bash
    python TotalSeg.py
+
+---
+
+## Author
+
+**Shima Sargordi**, AI / ML Engineer, Montreal
+
+[Website](https://shsargordi.github.io) | [LinkedIn](https://www.linkedin.com/in/shima-sargordi-6486597a) | [GitHub](https://github.com/shsargordi)
